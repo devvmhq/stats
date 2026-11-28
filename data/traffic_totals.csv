@@ -55,3 +55,5 @@ snapshot_at,label,kind,count,uniques
 2026-11-26T16:55:34Z,scheduled,views,3228,1339
 2026-11-27T16:41:13Z,scheduled,clones,2995,478
 2026-11-27T16:41:13Z,scheduled,views,2899,1234
+2026-11-28T15:33:06Z,scheduled,clones,2836,451
+2026-11-28T15:33:06Z,scheduled,views,2704,1166
