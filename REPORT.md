@@ -1,14 +1,14 @@
 # devvm adoption
 
-Latest snapshot: 2026-11-29 15:35 UTC. install.sh completion rate: 0.85 (from v0.1.0).
+Latest snapshot: 2026-11-30 19:15 UTC. install.sh completion rate: 0.86 (from v0.1.0).
 
 | release | published | archives | install.sh | upgrades (devvm upgrade) | brew or manual | platforms |
 | --- | --- | --- | --- | --- | --- | --- |
-| v0.2.0-rc.1 (pre) | 2026-11-21 | 49 | 8 | 5 | 32 | darwin/amd64 3, darwin/arm64 28, linux/amd64 15, linux/arm64 3 |
+| v0.2.0-rc.1 (pre) | 2026-11-21 | 52 | 8 | 5 | 35 | darwin/amd64 3, darwin/arm64 31, linux/amd64 15, linux/arm64 3 |
 | v0.1.1-rc.3 (pre) | 2026-11-13 | 36 | 6 | 8 | 18 | darwin/amd64 5, darwin/arm64 13, linux/amd64 15, linux/arm64 3 |
 | v0.1.1-rc.2 (pre) | 2026-11-09 | 22 | 2 | 7 | 12 | darwin/amd64 1, darwin/arm64 12, linux/amd64 8, linux/arm64 1 |
 | v0.1.1-rc.1 (pre) | 2026-11-07 | 1 | 0 | 0 | 0 | darwin/amd64 2, darwin/arm64 5, linux/amd64 2, linux/arm64 2 |
-| v0.1.0 | 2026-11-06 | 850 | 444 | 0 | 433 | darwin/amd64 23, darwin/arm64 409, linux/amd64 392, linux/arm64 26 |
+| v0.1.0 | 2026-11-06 | 878 | 461 | 0 | 444 | darwin/amd64 23, darwin/arm64 421, linux/amd64 408, linux/arm64 26 |
 
 ## v0.1.0: its first 14 days
 
@@ -17,15 +17,15 @@ Latest snapshot: 2026-11-29 15:35 UTC. install.sh completion rate: 0.85 (from v0
 | 3 | 315 | 159 | 132 | 0 |
 | 4 | 368 | 190 | 155 | 0 |
 | 5 | 409 | 214 | 179 | 0 |
-| 6 | 446 | 229 | 197 | 2 |
-| 7 | 477 | 247 | 212 | 2 |
-| 8 | 506 | 263 | 226 | 2 |
-| 9 | 538 | 271 | 233 | 2 |
-| 10 | 563 | 283 | 244 | 3 |
-| 11 | 592 | 301 | 259 | 3 |
-| 12 | 624 | 314 | 270 | 3 |
-| 13 | 646 | 336 | 287 | 1 |
-| 14 | 664 | 343 | 295 | 3 |
+| 6 | 446 | 229 | 197 | 1 |
+| 7 | 477 | 247 | 212 | 0 |
+| 8 | 506 | 263 | 226 | 1 |
+| 9 | 538 | 271 | 233 | 1 |
+| 10 | 563 | 283 | 244 | 2 |
+| 11 | 592 | 301 | 259 | 1 |
+| 12 | 624 | 314 | 270 | 1 |
+| 13 | 646 | 336 | 287 | 0 |
+| 14 | 664 | 343 | 295 | 1 |
 
 ## Traffic by week
 
@@ -36,17 +36,17 @@ Latest snapshot: 2026-11-29 15:35 UTC. install.sh completion rate: 0.85 (from v0
 | 2026-11-02 | 2660 | 2525 |
 | 2026-11-09 | 3176 | 1883 |
 | 2026-11-16 | 1486 | 1790 |
-| 2026-11-23 | 866 | 1057 |
+| 2026-11-23 | 949 | 2474 |
 
-## Top referrers, the 14 days to 2026-11-29
+## Top referrers, the 14 days to 2026-11-30
 
-- Google: 343 (272 unique)
-- github.com: 103 (76 unique)
-- youtube.com: 98 (67 unique)
-- t.co: 60 (48 unique)
-- linkedin.com: 31 (25 unique)
-- medium.com: 23 (20 unique)
-- go.bsky.app: 18 (16 unique)
-- search.brave.com: 18 (8 unique)
+- Google: 334 (262 unique)
+- github.com: 90 (68 unique)
+- youtube.com: 71 (43 unique)
+- t.co: 58 (46 unique)
+- linkedin.com: 27 (22 unique)
+- search.brave.com: 22 (10 unique)
+- medium.com: 21 (19 unique)
+- go.bsky.app: 17 (15 unique)
 - teams.public.onecdn.static.microsoft: 16 (14 unique)
-- discuss.pytorch.kr: 15 (14 unique)
+- discuss.pytorch.kr: 13 (11 unique)
