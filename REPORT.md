@@ -1,14 +1,14 @@
 # devvm adoption
 
-Latest snapshot: 2026-11-30 19:15 UTC. install.sh completion rate: 0.86 (from v0.1.0).
+Latest snapshot: 2026-12-02 02:33 UTC. install.sh completion rate: 0.86 (from v0.1.0).
 
 | release | published | archives | install.sh | upgrades (devvm upgrade) | brew or manual | platforms |
 | --- | --- | --- | --- | --- | --- | --- |
-| v0.2.0-rc.1 (pre) | 2026-11-21 | 52 | 8 | 5 | 35 | darwin/amd64 3, darwin/arm64 31, linux/amd64 15, linux/arm64 3 |
-| v0.1.1-rc.3 (pre) | 2026-11-13 | 36 | 6 | 8 | 18 | darwin/amd64 5, darwin/arm64 13, linux/amd64 15, linux/arm64 3 |
+| v0.2.0-rc.1 (pre) | 2026-11-21 | 54 | 8 | 5 | 36 | darwin/amd64 4, darwin/arm64 31, linux/amd64 16, linux/arm64 3 |
+| v0.1.1-rc.3 (pre) | 2026-11-13 | 37 | 6 | 8 | 19 | darwin/amd64 5, darwin/arm64 13, linux/amd64 16, linux/arm64 3 |
 | v0.1.1-rc.2 (pre) | 2026-11-09 | 22 | 2 | 7 | 12 | darwin/amd64 1, darwin/arm64 12, linux/amd64 8, linux/arm64 1 |
 | v0.1.1-rc.1 (pre) | 2026-11-07 | 1 | 0 | 0 | 0 | darwin/amd64 2, darwin/arm64 5, linux/amd64 2, linux/arm64 2 |
-| v0.1.0 | 2026-11-06 | 878 | 461 | 0 | 444 | darwin/amd64 23, darwin/arm64 421, linux/amd64 408, linux/arm64 26 |
+| v0.1.0 | 2026-11-06 | 904 | 469 | 0 | 462 | darwin/amd64 24, darwin/arm64 434, linux/amd64 417, linux/arm64 29 |
 
 ## v0.1.0: its first 14 days
 
@@ -17,15 +17,15 @@ Latest snapshot: 2026-11-30 19:15 UTC. install.sh completion rate: 0.86 (from v0
 | 3 | 315 | 159 | 132 | 0 |
 | 4 | 368 | 190 | 155 | 0 |
 | 5 | 409 | 214 | 179 | 0 |
-| 6 | 446 | 229 | 197 | 1 |
+| 6 | 446 | 229 | 197 | 0 |
 | 7 | 477 | 247 | 212 | 0 |
-| 8 | 506 | 263 | 226 | 1 |
-| 9 | 538 | 271 | 233 | 1 |
-| 10 | 563 | 283 | 244 | 2 |
-| 11 | 592 | 301 | 259 | 1 |
-| 12 | 624 | 314 | 270 | 1 |
+| 8 | 506 | 263 | 226 | 0 |
+| 9 | 538 | 271 | 233 | 0 |
+| 10 | 563 | 283 | 244 | 1 |
+| 11 | 592 | 301 | 259 | 0 |
+| 12 | 624 | 314 | 270 | 0 |
 | 13 | 646 | 336 | 287 | 0 |
-| 14 | 664 | 343 | 295 | 1 |
+| 14 | 664 | 343 | 295 | 0 |
 
 ## Traffic by week
 
@@ -37,16 +37,17 @@ Latest snapshot: 2026-11-30 19:15 UTC. install.sh completion rate: 0.86 (from v0
 | 2026-11-09 | 3176 | 1883 |
 | 2026-11-16 | 1486 | 1790 |
 | 2026-11-23 | 949 | 2474 |
+| 2026-11-30 | 122 | 83 |
 
-## Top referrers, the 14 days to 2026-11-30
+## Top referrers, the 14 days to 2026-12-02
 
-- Google: 334 (262 unique)
-- github.com: 90 (68 unique)
-- youtube.com: 71 (43 unique)
-- t.co: 58 (46 unique)
-- linkedin.com: 27 (22 unique)
-- search.brave.com: 22 (10 unique)
-- medium.com: 21 (19 unique)
+- Google: 302 (242 unique)
+- github.com: 78 (58 unique)
+- t.co: 53 (42 unique)
+- youtube.com: 51 (33 unique)
+- linkedin.com: 24 (19 unique)
+- search.brave.com: 22 (11 unique)
+- medium.com: 20 (18 unique)
 - go.bsky.app: 17 (15 unique)
-- teams.public.onecdn.static.microsoft: 16 (14 unique)
-- discuss.pytorch.kr: 13 (11 unique)
+- teams.public.onecdn.static.microsoft: 15 (13 unique)
+- devvm.dev: 9 (7 unique)
