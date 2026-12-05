@@ -1,14 +1,14 @@
 # devvm adoption
 
-Latest snapshot: 2026-12-04 14:52 UTC. install.sh completion rate: 0.86 (from v0.1.0).
+Latest snapshot: 2026-12-05 15:39 UTC. install.sh completion rate: 0.86 (from v0.1.0).
 
 | release | published | archives | install.sh | upgrades (devvm upgrade) | brew or manual | platforms |
 | --- | --- | --- | --- | --- | --- | --- |
-| v0.2.0-rc.1 (pre) | 2026-11-21 | 73 | 15 | 10 | 40 | darwin/amd64 4, darwin/arm64 42, linux/amd64 24, linux/arm64 3 |
+| v0.2.0-rc.1 (pre) | 2026-11-21 | 75 | 15 | 11 | 41 | darwin/amd64 4, darwin/arm64 43, linux/amd64 25, linux/arm64 3 |
 | v0.1.1-rc.3 (pre) | 2026-11-13 | 37 | 6 | 8 | 19 | darwin/amd64 5, darwin/arm64 13, linux/amd64 16, linux/arm64 3 |
 | v0.1.1-rc.2 (pre) | 2026-11-09 | 22 | 2 | 7 | 12 | darwin/amd64 1, darwin/arm64 12, linux/amd64 8, linux/arm64 1 |
 | v0.1.1-rc.1 (pre) | 2026-11-07 | 1 | 0 | 0 | 0 | darwin/amd64 2, darwin/arm64 5, linux/amd64 2, linux/arm64 2 |
-| v0.1.0 | 2026-11-06 | 967 | 506 | 0 | 490 | darwin/amd64 25, darwin/arm64 460, linux/amd64 449, linux/arm64 33 |
+| v0.1.0 | 2026-11-06 | 980 | 514 | 0 | 496 | darwin/amd64 25, darwin/arm64 468, linux/amd64 454, linux/arm64 33 |
 
 ## v0.1.0: its first 14 days
 
@@ -37,17 +37,17 @@ Latest snapshot: 2026-12-04 14:52 UTC. install.sh completion rate: 0.86 (from v0
 | 2026-11-09 | 3176 | 1883 |
 | 2026-11-16 | 1486 | 1790 |
 | 2026-11-23 | 949 | 2474 |
-| 2026-11-30 | 679 | 461 |
+| 2026-11-30 | 789 | 563 |
 
-## Top referrers, the 14 days to 2026-12-04
+## Top referrers, the 14 days to 2026-12-05
 
-- Google: 254 (194 unique)
-- github.com: 97 (68 unique)
-- youtube.com: 44 (29 unique)
-- t.co: 37 (34 unique)
-- search.brave.com: 22 (11 unique)
+- Google: 231 (180 unique)
+- github.com: 98 (69 unique)
+- youtube.com: 39 (24 unique)
+- t.co: 35 (33 unique)
+- search.brave.com: 22 (10 unique)
 - go.bsky.app: 18 (16 unique)
 - teams.public.onecdn.static.microsoft: 12 (12 unique)
-- medium.com: 11 (10 unique)
-- devvm.dev: 10 (8 unique)
-- linkedin.com: 10 (10 unique)
+- discuss.pytorch.kr: 9 (5 unique)
+- linkedin.com: 9 (9 unique)
+- medium.com: 9 (9 unique)
