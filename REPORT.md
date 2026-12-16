@@ -1,14 +1,14 @@
 # devvm adoption
 
-Latest snapshot: 2026-12-15 01:46 UTC. install.sh completion rate: 0.86 (from v0.1.0).
+Latest snapshot: 2026-12-16 02:20 UTC. install.sh completion rate: 0.86 (from v0.1.0).
 
 | release | published | archives | install.sh | upgrades (devvm upgrade) | brew or manual | platforms |
 | --- | --- | --- | --- | --- | --- | --- |
-| v0.2.0-rc.1 (pre) | 2026-11-21 | 104 | 22 | 13 | 60 | darwin/amd64 6, darwin/arm64 53, linux/amd64 38, linux/arm64 7 |
+| v0.2.0-rc.1 (pre) | 2026-11-21 | 109 | 22 | 13 | 64 | darwin/amd64 7, darwin/arm64 55, linux/amd64 39, linux/arm64 8 |
 | v0.1.1-rc.3 (pre) | 2026-11-13 | 37 | 6 | 8 | 19 | darwin/amd64 5, darwin/arm64 13, linux/amd64 16, linux/arm64 3 |
 | v0.1.1-rc.2 (pre) | 2026-11-09 | 22 | 2 | 7 | 12 | darwin/amd64 1, darwin/arm64 12, linux/amd64 8, linux/arm64 1 |
 | v0.1.1-rc.1 (pre) | 2026-11-07 | 1 | 0 | 0 | 0 | darwin/amd64 2, darwin/arm64 5, linux/amd64 2, linux/arm64 2 |
-| v0.1.0 | 2026-11-06 | 1131 | 582 | 0 | 584 | darwin/amd64 31, darwin/arm64 533, linux/amd64 529, linux/arm64 38 |
+| v0.1.0 | 2026-11-06 | 1149 | 589 | 0 | 596 | darwin/amd64 32, darwin/arm64 544, linux/amd64 534, linux/arm64 39 |
 
 ## v0.1.0: its first 14 days
 
@@ -40,7 +40,7 @@ Latest snapshot: 2026-12-15 01:46 UTC. install.sh completion rate: 0.86 (from v0
 | 2026-11-30 | 957 | 864 |
 | 2026-12-07 | 738 | 1750 |
 
-## Top referrers, the 14 days to 2026-12-15
+## Top referrers, the 14 days to 2026-12-16
 
 - Google: 155 (112 unique)
 - github.com: 91 (66 unique)
