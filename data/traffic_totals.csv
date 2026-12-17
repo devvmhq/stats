@@ -93,3 +93,5 @@ snapshot_at,label,kind,count,uniques
 2026-12-16T17:15:20Z,scheduled,views,1766,567
 2026-12-17T13:07:50Z,scheduled,clones,2731,413
 2026-12-17T13:07:50Z,scheduled,views,1621,499
+2026-12-17T21:42:03Z,manual,clones,2731,413
+2026-12-17T21:42:03Z,manual,views,1621,499
