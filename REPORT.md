@@ -1,15 +1,15 @@
 # devvm adoption
 
-Latest snapshot: 2026-12-22 14:03 UTC. install.sh completion rate: 0.86 (from v0.1.0).
+Latest snapshot: 2026-12-23 13:50 UTC. install.sh completion rate: 0.86 (from v0.1.0).
 
 | release | published | archives | install.sh | upgrades (devvm upgrade) | brew or manual | platforms |
 | --- | --- | --- | --- | --- | --- | --- |
-| v0.2.1 | 2026-12-17 | 209 | 37 | 14 | 152 | darwin/amd64 6, darwin/arm64 131, linux/amd64 63, linux/arm64 9 |
-| v0.2.0-rc.1 (pre) | 2026-11-21 | 126 | 22 | 16 | 77 | darwin/amd64 8, darwin/arm64 63, linux/amd64 46, linux/arm64 9 |
+| v0.2.1 | 2026-12-17 | 239 | 45 | 18 | 169 | darwin/amd64 8, darwin/arm64 145, linux/amd64 76, linux/arm64 10 |
+| v0.2.0-rc.1 (pre) | 2026-11-21 | 130 | 24 | 16 | 79 | darwin/amd64 11, darwin/arm64 63, linux/amd64 47, linux/arm64 9 |
 | v0.1.1-rc.3 (pre) | 2026-11-13 | 41 | 6 | 8 | 23 | darwin/amd64 6, darwin/arm64 14, linux/amd64 17, linux/arm64 4 |
 | v0.1.1-rc.2 (pre) | 2026-11-09 | 26 | 2 | 7 | 16 | darwin/amd64 2, darwin/arm64 13, linux/amd64 9, linux/arm64 2 |
 | v0.1.1-rc.1 (pre) | 2026-11-07 | 5 | 0 | 0 | 1 | darwin/amd64 3, darwin/arm64 6, linux/amd64 3, linux/arm64 3 |
-| v0.1.0 | 2026-11-06 | 1176 | 604 | 0 | 613 | darwin/amd64 33, darwin/arm64 556, linux/amd64 546, linux/arm64 41 |
+| v0.1.0 | 2026-11-06 | 1179 | 604 | 0 | 616 | darwin/amd64 33, darwin/arm64 556, linux/amd64 547, linux/arm64 43 |
 
 ## v0.2.1: its first 14 days
 
@@ -20,6 +20,7 @@ Latest snapshot: 2026-12-22 14:03 UTC. install.sh completion rate: 0.86 (from v0
 | 3 | 158 | 28 | 38 | 14 |
 | 4 | 187 | 34 | 42 | 13 |
 | 5 | 209 | 37 | 46 | 14 |
+| 6 | 239 | 45 | 57 | 18 |
 
 ## v0.1.0: its first 14 days
 
@@ -51,17 +52,17 @@ Latest snapshot: 2026-12-22 14:03 UTC. install.sh completion rate: 0.86 (from v0
 | 2026-11-30 | 957 | 864 |
 | 2026-12-07 | 738 | 1750 |
 | 2026-12-14 | 965 | 1449 |
-| 2026-12-21 | 64 | 456 |
+| 2026-12-21 | 154 | 1549 |
 
-## Top referrers, the 14 days to 2026-12-22
+## Top referrers, the 14 days to 2026-12-23
 
-- Google: 131 (103 unique)
-- github.com: 112 (52 unique)
-- youtube.com: 17 (14 unique)
+- Google: 132 (105 unique)
+- github.com: 117 (53 unique)
+- youtube.com: 14 (12 unique)
 - l.threads.com: 13 (10 unique)
 - Bing: 11 (3 unique)
-- t.co: 10 (8 unique)
-- DuckDuckGo: 9 (5 unique)
+- t.co: 11 (9 unique)
+- DuckDuckGo: 8 (4 unique)
 - m.facebook.com: 8 (6 unique)
-- chatgpt.com: 7 (5 unique)
-- linkedin.com: 6 (3 unique)
+- chatgpt.com: 6 (4 unique)
+- search.brave.com: 6 (5 unique)
