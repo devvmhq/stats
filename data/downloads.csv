@@ -1105,3 +1105,13 @@ snapshot_at,label,tag,prerelease,published_at,asset,kind,os,arch,download_count
 2026-12-24T13:54:56Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,devvm-0.2.1-linux-arm64.tar.gz,archive,linux,arm64,12
 2026-12-24T13:54:56Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,devvm-0.2.1.tar.gz,source,,,5
 2026-12-24T13:54:56Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,install.sh,install_sh,,,52
+2026-12-25T13:49:30Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,SHA256SUMS,sums,,,85
+2026-12-25T13:49:30Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,SHA256SUMS.ci.minisig,other,,,45
+2026-12-25T13:49:30Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,SHA256SUMS.cosign.minisig,other,,,45
+2026-12-25T13:49:30Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,SHA256SUMS.minisig,minisig,,,70
+2026-12-25T13:49:30Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,devvm-0.2.1-darwin-amd64.tar.gz,archive,darwin,amd64,9
+2026-12-25T13:49:30Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,devvm-0.2.1-darwin-arm64.tar.gz,archive,darwin,arm64,172
+2026-12-25T13:49:30Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,devvm-0.2.1-linux-amd64.tar.gz,archive,linux,amd64,90
+2026-12-25T13:49:30Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,devvm-0.2.1-linux-arm64.tar.gz,archive,linux,arm64,12
+2026-12-25T13:49:30Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,devvm-0.2.1.tar.gz,source,,,5
+2026-12-25T13:49:30Z,scheduled,v0.2.1,false,2026-12-17T19:34:15Z,install.sh,install_sh,,,56
