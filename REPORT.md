@@ -1,15 +1,15 @@
 # devvm adoption
 
-Latest snapshot: 2026-12-25 13:49 UTC. install.sh completion rate: 0.86 (from v0.1.0).
+Latest snapshot: 2026-12-26 13:05 UTC. install.sh completion rate: 0.86 (from v0.1.0).
 
 | release | published | archives | install.sh | upgrades (devvm upgrade) | brew or manual | platforms |
 | --- | --- | --- | --- | --- | --- | --- |
-| v0.2.1 | 2026-12-17 | 283 | 56 | 22 | 198 | darwin/amd64 9, darwin/arm64 172, linux/amd64 90, linux/arm64 12 |
+| v0.2.1 | 2026-12-17 | 295 | 63 | 17 | 205 | darwin/amd64 11, darwin/arm64 177, linux/amd64 94, linux/arm64 13 |
 | v0.2.0-rc.1 (pre) | 2026-11-21 | 130 | 24 | 16 | 79 | darwin/amd64 11, darwin/arm64 63, linux/amd64 47, linux/arm64 9 |
 | v0.1.1-rc.3 (pre) | 2026-11-13 | 43 | 6 | 8 | 25 | darwin/amd64 6, darwin/arm64 14, linux/amd64 19, linux/arm64 4 |
 | v0.1.1-rc.2 (pre) | 2026-11-09 | 26 | 2 | 7 | 16 | darwin/amd64 2, darwin/arm64 13, linux/amd64 9, linux/arm64 2 |
 | v0.1.1-rc.1 (pre) | 2026-11-07 | 5 | 0 | 0 | 1 | darwin/amd64 3, darwin/arm64 6, linux/amd64 3, linux/arm64 3 |
-| v0.1.0 | 2026-11-06 | 1179 | 604 | 0 | 616 | darwin/amd64 33, darwin/arm64 556, linux/amd64 547, linux/arm64 43 |
+| v0.1.0 | 2026-11-06 | 1183 | 604 | 0 | 620 | darwin/amd64 34, darwin/arm64 557, linux/amd64 548, linux/arm64 44 |
 
 ## v0.2.1: its first 14 days
 
@@ -23,6 +23,7 @@ Latest snapshot: 2026-12-25 13:49 UTC. install.sh completion rate: 0.86 (from v0
 | 6 | 239 | 45 | 57 | 18 |
 | 7 | 263 | 52 | 66 | 21 |
 | 8 | 283 | 56 | 70 | 22 |
+| 9 | 295 | 63 | 71 | 17 |
 
 ## v0.1.0: its first 14 days
 
@@ -54,17 +55,17 @@ Latest snapshot: 2026-12-25 13:49 UTC. install.sh completion rate: 0.86 (from v0
 | 2026-11-30 | 957 | 864 |
 | 2026-12-07 | 738 | 1750 |
 | 2026-12-14 | 965 | 1449 |
-| 2026-12-21 | 357 | 2024 |
+| 2026-12-21 | 418 | 2918 |
 
-## Top referrers, the 14 days to 2026-12-25
+## Top referrers, the 14 days to 2026-12-26
 
-- Google: 130 (98 unique)
-- github.com: 113 (48 unique)
+- Google: 127 (94 unique)
+- github.com: 108 (43 unique)
 - l.threads.com: 13 (10 unique)
-- youtube.com: 13 (11 unique)
-- Bing: 11 (3 unique)
-- t.co: 9 (8 unique)
-- DuckDuckGo: 8 (4 unique)
+- youtube.com: 10 (9 unique)
+- Bing: 8 (4 unique)
 - m.facebook.com: 8 (6 unique)
+- t.co: 7 (7 unique)
+- DuckDuckGo: 6 (3 unique)
 - chatgpt.com: 6 (4 unique)
-- discuss.pytorch.kr: 6 (4 unique)
+- discuss.pytorch.kr: 6 (3 unique)
