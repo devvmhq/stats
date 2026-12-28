@@ -117,3 +117,5 @@ snapshot_at,label,kind,count,uniques
 2026-12-26T13:05:56Z,scheduled,views,1658,420
 2026-12-27T13:19:37Z,scheduled,clones,5217,464
 2026-12-27T13:19:37Z,scheduled,views,1553,406
+2026-12-28T16:39:54Z,release v0.2.2,clones,6013,465
+2026-12-28T16:39:54Z,release v0.2.2,views,1457,391
