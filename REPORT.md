@@ -1,22 +1,22 @@
 # devvm adoption
 
-Latest snapshot: 2026-12-28 16:39 UTC. install.sh completion rate: 0.86 (from v0.1.0).
+Latest snapshot: 2026-12-29 15:01 UTC. install.sh completion rate: 0.86 (from v0.1.0).
 
 | release | published | archives | install.sh | upgrades (devvm upgrade) | brew or manual | platforms |
 | --- | --- | --- | --- | --- | --- | --- |
-| v0.2.2 | 2026-12-28 | 0 | 0 | 0 | 0 | darwin/amd64 0, darwin/arm64 0, linux/amd64 0, linux/arm64 0 |
-| v0.2.1 | 2026-12-17 | 327 | 76 | 18 | 222 | darwin/amd64 12, darwin/arm64 194, linux/amd64 107, linux/arm64 14 |
+| v0.2.2 | 2026-12-28 | 78 | 14 | 7 | 37 | darwin/amd64 5, darwin/arm64 45, linux/amd64 21, linux/arm64 7 |
+| v0.2.1 | 2026-12-17 | 335 | 76 | 18 | 229 | darwin/amd64 13, darwin/arm64 196, linux/amd64 109, linux/arm64 17 |
 | v0.2.0-rc.1 (pre) | 2026-11-21 | 131 | 24 | 16 | 80 | darwin/amd64 11, darwin/arm64 64, linux/amd64 47, linux/arm64 9 |
 | v0.1.1-rc.3 (pre) | 2026-11-13 | 43 | 6 | 8 | 25 | darwin/amd64 6, darwin/arm64 14, linux/amd64 19, linux/arm64 4 |
 | v0.1.1-rc.2 (pre) | 2026-11-09 | 26 | 2 | 7 | 16 | darwin/amd64 2, darwin/arm64 13, linux/amd64 9, linux/arm64 2 |
 | v0.1.1-rc.1 (pre) | 2026-11-07 | 5 | 0 | 0 | 1 | darwin/amd64 3, darwin/arm64 6, linux/amd64 3, linux/arm64 3 |
-| v0.1.0 | 2026-11-06 | 1184 | 604 | 0 | 621 | darwin/amd64 34, darwin/arm64 558, linux/amd64 548, linux/arm64 44 |
+| v0.1.0 | 2026-11-06 | 1185 | 604 | 0 | 622 | darwin/amd64 34, darwin/arm64 558, linux/amd64 549, linux/arm64 44 |
 
 ## v0.2.2: its first 14 days
 
 | day | archives | install.sh | minisig | upgrades (cumulative) |
 | --- | --- | --- | --- | --- |
-| 1 | 0 | 0 | 0 | 0 |
+| 1 | 78 | 14 | 19 | 7 |
 
 ## v0.2.1: its first 14 days
 
@@ -33,6 +33,7 @@ Latest snapshot: 2026-12-28 16:39 UTC. install.sh completion rate: 0.86 (from v0
 | 9 | 295 | 63 | 71 | 17 |
 | 10 | 305 | 72 | 80 | 18 |
 | 11 | 327 | 76 | 83 | 18 |
+| 12 | 335 | 76 | 83 | 18 |
 
 ## v0.1.0: its first 14 days
 
@@ -65,16 +66,17 @@ Latest snapshot: 2026-12-28 16:39 UTC. install.sh completion rate: 0.86 (from v0
 | 2026-12-07 | 738 | 1750 |
 | 2026-12-14 | 965 | 1449 |
 | 2026-12-21 | 492 | 4564 |
+| 2026-12-28 | 82 | 881 |
 
-## Top referrers, the 14 days to 2026-12-28
+## Top referrers, the 14 days to 2026-12-29
 
-- Google: 109 (78 unique)
-- github.com: 106 (43 unique)
+- Google: 105 (73 unique)
+- github.com: 85 (41 unique)
 - l.threads.com: 13 (10 unique)
 - m.facebook.com: 8 (6 unique)
-- Bing: 7 (4 unique)
-- t.co: 7 (7 unique)
-- youtube.com: 7 (6 unique)
-- DuckDuckGo: 6 (3 unique)
+- t.co: 8 (7 unique)
+- DuckDuckGo: 7 (4 unique)
+- discuss.pytorch.kr: 7 (4 unique)
+- Bing: 6 (3 unique)
 - chatgpt.com: 6 (4 unique)
-- linkedin.com: 6 (4 unique)
+- youtube.com: 5 (5 unique)
