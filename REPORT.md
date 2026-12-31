@@ -1,10 +1,10 @@
 # devvm adoption
 
-Latest snapshot: 2026-12-30 14:21 UTC. install.sh completion rate: 0.86 (from v0.1.0).
+Latest snapshot: 2026-12-31 14:33 UTC. install.sh completion rate: 0.86 (from v0.1.0).
 
 | release | published | archives | install.sh | upgrades (devvm upgrade) | brew or manual | platforms |
 | --- | --- | --- | --- | --- | --- | --- |
-| v0.2.3 | 2026-12-29 | 56 | 10 | 3 | 43 | darwin/amd64 4, darwin/arm64 33, linux/amd64 13, linux/arm64 6 |
+| v0.2.3 | 2026-12-29 | 108 | 20 | 6 | 76 | darwin/amd64 4, darwin/arm64 68, linux/amd64 30, linux/arm64 6 |
 | v0.2.2 | 2026-12-28 | 110 | 21 | 10 | 55 | darwin/amd64 6, darwin/arm64 64, linux/amd64 30, linux/arm64 10 |
 | v0.2.1 | 2026-12-17 | 337 | 76 | 19 | 230 | darwin/amd64 14, darwin/arm64 196, linux/amd64 110, linux/arm64 17 |
 | v0.2.0-rc.1 (pre) | 2026-11-21 | 131 | 24 | 16 | 80 | darwin/amd64 11, darwin/arm64 64, linux/amd64 47, linux/arm64 9 |
@@ -18,6 +18,7 @@ Latest snapshot: 2026-12-30 14:21 UTC. install.sh completion rate: 0.86 (from v0
 | day | archives | install.sh | minisig | upgrades (cumulative) |
 | --- | --- | --- | --- | --- |
 | 1 | 56 | 10 | 12 | 3 |
+| 2 | 108 | 20 | 23 | 6 |
 
 ## v0.2.2: its first 14 days
 
@@ -25,6 +26,7 @@ Latest snapshot: 2026-12-30 14:21 UTC. install.sh completion rate: 0.86 (from v0
 | --- | --- | --- | --- | --- |
 | 1 | 78 | 14 | 19 | 7 |
 | 2 | 110 | 21 | 28 | 10 |
+| 3 | 110 | 21 | 28 | 10 |
 
 ## v0.2.1: its first 14 days
 
@@ -43,6 +45,7 @@ Latest snapshot: 2026-12-30 14:21 UTC. install.sh completion rate: 0.86 (from v0
 | 11 | 327 | 76 | 83 | 18 |
 | 12 | 335 | 76 | 83 | 18 |
 | 13 | 337 | 76 | 84 | 19 |
+| 14 | 337 | 76 | 84 | 19 |
 
 ## v0.1.0: its first 14 days
 
@@ -75,17 +78,17 @@ Latest snapshot: 2026-12-30 14:21 UTC. install.sh completion rate: 0.86 (from v0
 | 2026-12-07 | 738 | 1750 |
 | 2026-12-14 | 965 | 1449 |
 | 2026-12-21 | 492 | 4564 |
-| 2026-12-28 | 149 | 1157 |
+| 2026-12-28 | 198 | 1315 |
 
-## Top referrers, the 14 days to 2026-12-30
+## Top referrers, the 14 days to 2026-12-31
 
-- Google: 107 (70 unique)
-- github.com: 82 (40 unique)
+- Google: 111 (67 unique)
+- github.com: 72 (40 unique)
 - l.threads.com: 13 (10 unique)
-- DuckDuckGo: 8 (5 unique)
+- Bing: 8 (5 unique)
 - m.facebook.com: 8 (6 unique)
 - t.co: 8 (7 unique)
-- Bing: 7 (4 unique)
-- discuss.pytorch.kr: 7 (4 unique)
+- discuss.pytorch.kr: 6 (4 unique)
+- DuckDuckGo: 5 (5 unique)
 - devvm.dev: 5 (5 unique)
 - youtube.com: 5 (5 unique)
