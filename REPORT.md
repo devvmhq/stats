@@ -1,12 +1,12 @@
 # devvm adoption
 
-Latest snapshot: 2026-12-31 14:33 UTC. install.sh completion rate: 0.86 (from v0.1.0).
+Latest snapshot: 2027-01-01 14:58 UTC. install.sh completion rate: 0.86 (from v0.1.0).
 
 | release | published | archives | install.sh | upgrades (devvm upgrade) | brew or manual | platforms |
 | --- | --- | --- | --- | --- | --- | --- |
-| v0.2.3 | 2026-12-29 | 108 | 20 | 6 | 76 | darwin/amd64 4, darwin/arm64 68, linux/amd64 30, linux/arm64 6 |
+| v0.2.3 | 2026-12-29 | 137 | 28 | 6 | 94 | darwin/amd64 5, darwin/arm64 88, linux/amd64 38, linux/arm64 6 |
 | v0.2.2 | 2026-12-28 | 110 | 21 | 10 | 55 | darwin/amd64 6, darwin/arm64 64, linux/amd64 30, linux/arm64 10 |
-| v0.2.1 | 2026-12-17 | 337 | 76 | 19 | 230 | darwin/amd64 14, darwin/arm64 196, linux/amd64 110, linux/arm64 17 |
+| v0.2.1 | 2026-12-17 | 339 | 77 | 19 | 230 | darwin/amd64 14, darwin/arm64 198, linux/amd64 110, linux/arm64 17 |
 | v0.2.0-rc.1 (pre) | 2026-11-21 | 131 | 24 | 16 | 80 | darwin/amd64 11, darwin/arm64 64, linux/amd64 47, linux/arm64 9 |
 | v0.1.1-rc.3 (pre) | 2026-11-13 | 43 | 6 | 8 | 25 | darwin/amd64 6, darwin/arm64 14, linux/amd64 19, linux/arm64 4 |
 | v0.1.1-rc.2 (pre) | 2026-11-09 | 26 | 2 | 7 | 16 | darwin/amd64 2, darwin/arm64 13, linux/amd64 9, linux/arm64 2 |
@@ -19,6 +19,7 @@ Latest snapshot: 2026-12-31 14:33 UTC. install.sh completion rate: 0.86 (from v0
 | --- | --- | --- | --- | --- |
 | 1 | 56 | 10 | 12 | 3 |
 | 2 | 108 | 20 | 23 | 6 |
+| 3 | 137 | 28 | 30 | 6 |
 
 ## v0.2.2: its first 14 days
 
@@ -27,6 +28,7 @@ Latest snapshot: 2026-12-31 14:33 UTC. install.sh completion rate: 0.86 (from v0
 | 1 | 78 | 14 | 19 | 7 |
 | 2 | 110 | 21 | 28 | 10 |
 | 3 | 110 | 21 | 28 | 10 |
+| 4 | 110 | 21 | 28 | 10 |
 
 ## v0.2.1: its first 14 days
 
@@ -78,17 +80,17 @@ Latest snapshot: 2026-12-31 14:33 UTC. install.sh completion rate: 0.86 (from v0
 | 2026-12-07 | 738 | 1750 |
 | 2026-12-14 | 965 | 1449 |
 | 2026-12-21 | 492 | 4564 |
-| 2026-12-28 | 198 | 1315 |
+| 2026-12-28 | 294 | 1456 |
 
-## Top referrers, the 14 days to 2026-12-31
+## Top referrers, the 14 days to 2027-01-01
 
-- Google: 111 (67 unique)
-- github.com: 72 (40 unique)
-- l.threads.com: 13 (10 unique)
-- Bing: 8 (5 unique)
+- Google: 112 (65 unique)
+- github.com: 59 (36 unique)
+- t.co: 14 (11 unique)
+- Bing: 9 (5 unique)
+- linkedin.com: 9 (7 unique)
 - m.facebook.com: 8 (6 unique)
-- t.co: 8 (7 unique)
+- devvm.dev: 7 (6 unique)
+- com.linkedin.android: 6 (3 unique)
 - discuss.pytorch.kr: 6 (4 unique)
 - DuckDuckGo: 5 (5 unique)
-- devvm.dev: 5 (5 unique)
-- youtube.com: 5 (5 unique)
