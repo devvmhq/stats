@@ -529,3 +529,13 @@ snapshot_date,path,title,count,uniques
 2027-01-01,/devvmhq/devvm/releases,/releases,26,18
 2027-01-01,/devvmhq/devvm/releases/tag/v0.2.1,/releases/tag/v0.2.1,15,13
 2027-01-01,/devvmhq/devvm/tree/main,/tree/main,9,7
+2027-01-02,/devvmhq/devvm,Overview,497,273
+2027-01-02,/devvmhq/devvm/commits/main,/commits/main,14,11
+2027-01-02,/devvmhq/devvm/discussions,/discussions,19,9
+2027-01-02,/devvmhq/devvm/issues,/issues,69,35
+2027-01-02,/devvmhq/devvm/issues/101,/issues/101,7,5
+2027-01-02,/devvmhq/devvm/pull/89,/pull/89,17,8
+2027-01-02,/devvmhq/devvm/pulls,/pulls,42,19
+2027-01-02,/devvmhq/devvm/releases,/releases,20,15
+2027-01-02,/devvmhq/devvm/releases/tag/v0.2.1,/releases/tag/v0.2.1,12,10
+2027-01-02,/devvmhq/devvm/tree/main,/tree/main,9,6

@@ -529,3 +529,13 @@ snapshot_date,referrer,count,uniques
 2027-01-01,linkedin.com,9,7
 2027-01-01,m.facebook.com,8,6
 2027-01-01,t.co,14,11
+2027-01-02,Bing,9,5
+2027-01-02,DuckDuckGo,4,4
+2027-01-02,Google,110,64
+2027-01-02,com.linkedin.android,6,3
+2027-01-02,devvm.dev,7,5
+2027-01-02,discuss.pytorch.kr,6,4
+2027-01-02,github.com,55,33
+2027-01-02,linkedin.com,8,8
+2027-01-02,search.brave.com,6,6
+2027-01-02,t.co,17,14
